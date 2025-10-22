@@ -1,0 +1,224 @@
+﻿    Kobieta is a plec.
+    Mezczyzna is a plec.
+
+    Artretyzm is a stan-zdrowia.
+    Astma is a stan-zdrowia.
+    Cukrzyca is a stan-zdrowia.
+    Nadcisnienie is a stan-zdrowia.
+    Otylosc is a stan-zdrowia.
+    Rak is a stan-zdrowia.
+
+    Nagly is a typ-przyjecia.
+    Pilny is a typ-przyjecia.
+    Planowy is a typ-przyjecia.
+
+    Adam-Ross is a doktor.
+    Austin-Jackson is a doktor.
+    Bailey-Gonzalez is a doktor.
+    Caleb-James is a doktor.
+    Cameron-Young is a doktor.
+    Caroline-Choi is a doktor.
+    Felicia-Morrison is a doktor.
+    Gerald-Hooper is a doktor.
+    Gina-Weaver is a doktor.
+    Gregory-Hansen is a doktor.
+    Gregory-Lambert is a doktor.
+    Gregory-Smith is a doktor.
+    Kimberly-Petersen is a doktor.
+    Krista-Smith is a doktor.
+    Kristie-Morgan is a doktor.
+    Kristin-Martinez is a doktor.
+    Kristina-Frazier is a doktor.
+    Krystal-Fox is a doktor.
+    Ryan-Ross is a doktor.
+    Sabrina-Rogers is a doktor.
+    Samantha-Davies is a doktor.
+    Tracey-Spence is a doktor.
+    Travis-Parsons is a doktor.
+    Tyler-Braun is a doktor.
+
+    Adams-Molina is a szpital.
+    Alvarado-Deleon is a szpital.
+    Brown-And-Jones-Weaver is a szpital.
+    Hammond-Ltd is a szpital.
+    Newton-White is a szpital.
+    Perez-And-Ochoa-White is a szpital.
+    Turner-Cook-Banks-And is a szpital.
+
+    Aetna is a ubezpieczyciel.
+    Blue-Cross is a ubezpieczyciel.
+    Cigna is a ubezpieczyciel.
+    Medicare is a ubezpieczyciel.
+    Unitedhealthcare is a ubezpieczyciel.
+
+    Aspirin is a lek.
+    Ibuprofen is a lek.
+    Lipitor is a lek.
+    Paracetamol is a lek.
+    Penicillin is a lek.
+
+    Bobby-Jackson is a pacjent and has-age equal-to 30 and has-grupe-krwi equal-to 'B-'.
+    Bobby-Jackson has-plec Mezczyzna.
+    Bobby-Jackson has-stan-zdrowia Rak.
+    Bobby-Jackson has-doktor Adam-Ross.
+    Bobby-Jackson has-szpital Adams-Molina.
+    Bobby-Jackson has-ubezpieczyciel Blue-Cross.
+    Bobby-Jackson has-typ-przyjecia Pilny.
+    Bobby-Jackson has-lek Paracetamol.
+
+    Leslie-Terry is a pacjent and has-age equal-to 62 and has-grupe-krwi equal-to 'A+'.
+    Leslie-Terry has-plec Mezczyzna.
+    Leslie-Terry has-stan-zdrowia Otylosc.
+    Leslie-Terry has-doktor Samantha-Davies.
+    Leslie-Terry has-szpital Brown-And-Jones-Weaver.
+    Leslie-Terry has-ubezpieczyciel Medicare.
+    Leslie-Terry has-typ-przyjecia Nagly.
+    Leslie-Terry has-lek Ibuprofen.
+
+    Danny-Smith is a pacjent and has-age equal-to 76 and has-grupe-krwi equal-to 'A-'.
+    Danny-Smith has-plec Kobieta.
+    Danny-Smith has-stan-zdrowia Otylosc.
+    Danny-Smith has-doktor Felicia-Morrison.
+    Danny-Smith has-szpital Turner-Cook-Banks-And.
+    Danny-Smith has-ubezpieczyciel Aetna.
+    Danny-Smith has-typ-przyjecia Nagly.
+    Danny-Smith has-lek Aspirin.
+
+    Andrew-Watts is a pacjent and has-age equal-to 28 and has-grupe-krwi equal-to 'O+'.
+    Andrew-Watts has-plec Kobieta.
+    Andrew-Watts has-stan-zdrowia Cukrzyca.
+    Andrew-Watts has-doktor Caleb-James.
+    Andrew-Watts has-szpital Newton-White.
+    Andrew-Watts has-ubezpieczyciel Medicare.
+    Andrew-Watts has-typ-przyjecia Planowy.
+    Andrew-Watts has-lek Ibuprofen.
+
+    Adrienne-Bell is a pacjent and has-age equal-to 43 and has-grupe-krwi equal-to 'AB+'.
+    Adrienne-Bell has-plec Kobieta.
+    Adrienne-Bell has-stan-zdrowia Rak.
+    Adrienne-Bell has-doktor Gina-Weaver.
+    Adrienne-Bell has-szpital Adams-Molina.
+    Adrienne-Bell has-ubezpieczyciel Aetna.
+    Adrienne-Bell has-typ-przyjecia Pilny.
+    Adrienne-Bell has-lek Penicillin.
+
+Emily-Johnson is a pacjent and has-age equal-to 36 and has-grupe-krwi equal-to 'A+'.
+Emily-Johnson has-plec Mezczyzna.
+Emily-Johnson has-stan-zdrowia Astma.
+Emily-Johnson has-doktor Felicia-Morrison.
+Emily-Johnson has-szpital Newton-White.
+Emily-Johnson has-ubezpieczyciel Unitedhealthcare.
+Emily-Johnson has-typ-przyjecia Pilny.
+Emily-Johnson has-lek Ibuprofen.
+
+Edward-Edwards is a pacjent and has-age equal-to 21 and has-grupe-krwi equal-to 'AB-'.
+Edward-Edwards has-plec Kobieta.
+Edward-Edwards has-stan-zdrowia Cukrzyca.
+Edward-Edwards has-doktor Tracey-Spence.
+Edward-Edwards has-szpital Perez-And-Ochoa-White.
+Edward-Edwards has-ubezpieczyciel Medicare.
+Edward-Edwards has-typ-przyjecia Nagly.
+Edward-Edwards has-lek Paracetamol.
+
+Christina-Martinez is a pacjent and has-age equal-to 20 and has-grupe-krwi equal-to 'A+'.
+Christina-Martinez has-plec Kobieta.
+Christina-Martinez has-stan-zdrowia Rak.
+Christina-Martinez has-doktor Austin-Jackson.
+Christina-Martinez has-szpital Adams-Molina.
+Christina-Martinez has-ubezpieczyciel Cigna.
+Christina-Martinez has-typ-przyjecia Nagly.
+Christina-Martinez has-lek Paracetamol.
+
+Jasmine-Aguilar is a pacjent and has-age equal-to 82 and has-grupe-krwi equal-to 'AB+'.
+Jasmine-Aguilar has-plec Mezczyzna.
+Jasmine-Aguilar has-stan-zdrowia Astma.
+Jasmine-Aguilar has-doktor Krystal-Fox.
+Jasmine-Aguilar has-szpital Hammond-Ltd.
+Jasmine-Aguilar has-ubezpieczyciel Cigna.
+Jasmine-Aguilar has-typ-przyjecia Planowy.
+Jasmine-Aguilar has-lek Aspirin.
+
+Christopher-Berg is a pacjent and has-age equal-to 58 and has-grupe-krwi equal-to 'AB-'.
+Christopher-Berg has-plec Kobieta.
+Christopher-Berg has-stan-zdrowia Rak.
+Christopher-Berg has-doktor Tyler-Braun.
+Christopher-Berg has-szpital Newton-White.
+Christopher-Berg has-ubezpieczyciel Unitedhealthcare.
+Christopher-Berg has-typ-przyjecia Planowy.
+Christopher-Berg has-lek Paracetamol.
+
+Michelle-Daniels is a pacjent and has-age equal-to 72 and has-grupe-krwi equal-to 'O+'.
+Michelle-Daniels has-plec Mezczyzna.
+Michelle-Daniels has-stan-zdrowia Rak.
+Michelle-Daniels has-doktor Adam-Ross.
+Michelle-Daniels has-szpital Newton-White.
+Michelle-Daniels has-ubezpieczyciel Medicare.
+Michelle-Daniels has-typ-przyjecia Pilny.
+Michelle-Daniels has-lek Paracetamol.
+
+Aaron-Martinez is a pacjent and has-age equal-to 38 and has-grupe-krwi equal-to 'A-'.
+Aaron-Martinez has-plec Kobieta.
+Aaron-Martinez has-stan-zdrowia Nadcisnienie.
+Aaron-Martinez has-doktor Austin-Jackson.
+Aaron-Martinez has-szpital Perez-And-Ochoa-White.
+Aaron-Martinez has-ubezpieczyciel Medicare.
+Aaron-Martinez has-typ-przyjecia Pilny.
+Aaron-Martinez has-lek Lipitor.
+
+Connor-Hansen is a pacjent and has-age equal-to 75 and has-grupe-krwi equal-to 'A+'.
+Connor-Hansen has-plec Kobieta.
+Connor-Hansen has-stan-zdrowia Cukrzyca.
+Connor-Hansen has-doktor Gregory-Hansen.
+Connor-Hansen has-szpital Brown-And-Jones-Weaver.
+Connor-Hansen has-ubezpieczyciel Cigna.
+Connor-Hansen has-typ-przyjecia Nagly.
+Connor-Hansen has-lek Penicillin.
+
+Robert-Bauer is a pacjent and has-age equal-to 68 and has-grupe-krwi equal-to 'AB+'.
+Robert-Bauer has-plec Kobieta.
+Robert-Bauer has-stan-zdrowia Astma.
+Robert-Bauer has-doktor Tracey-Spence.
+Robert-Bauer has-szpital Adams-Molina.
+Robert-Bauer has-ubezpieczyciel Unitedhealthcare.
+Robert-Bauer has-typ-przyjecia Pilny.
+Robert-Bauer has-lek Lipitor.
+
+Brooke-Brady is a pacjent and has-age equal-to 44 and has-grupe-krwi equal-to 'AB+'.
+Brooke-Brady has-plec Kobieta.
+Brooke-Brady has-stan-zdrowia Rak.
+Brooke-Brady has-doktor Gregory-Lambert.
+Brooke-Brady has-szpital Alvarado-Deleon.
+Brooke-Brady has-ubezpieczyciel Unitedhealthcare.
+Brooke-Brady has-typ-przyjecia Pilny.
+Brooke-Brady has-lek Paracetamol.
+
+Haley-Perkins is a pacjent and has-age equal-to 63 and has-grupe-krwi equal-to 'A+'.
+Haley-Perkins has-plec Kobieta.
+Haley-Perkins has-stan-zdrowia Artretyzm.
+Haley-Perkins has-doktor Bailey-Gonzalez.
+Haley-Perkins has-szpital Turner-Cook-Banks-And.
+Haley-Perkins has-ubezpieczyciel Unitedhealthcare.
+Haley-Perkins has-typ-przyjecia Planowy.
+Haley-Perkins has-lek Paracetamol.
+
+Luke-Burgess is a pacjent and has-age equal-to 34 and has-grupe-krwi equal-to 'A-'.
+Luke-Burgess has-plec Kobieta.
+Luke-Burgess has-stan-zdrowia Nadcisnienie.
+Luke-Burgess has-doktor Kristina-Frazier.
+Luke-Burgess has-szpital Hammond-Ltd.
+Luke-Burgess has-ubezpieczyciel Blue-Cross.
+Luke-Burgess has-typ-przyjecia Planowy.
+Luke-Burgess has-lek Aspirin.
+
+Daniel-Schmidt is a pacjent and has-age equal-to 63 and has-grupe-krwi equal-to 'B+'.
+Daniel-Schmidt has-plec Mezczyzna.
+Daniel-Schmidt has-stan-zdrowia Astma.
+Daniel-Schmidt has-doktor Gregory-Smith.
+Daniel-Schmidt has-szpital Hammond-Ltd.
+Daniel-Schmidt has-ubezpieczyciel Cigna.
+Daniel-Schmidt has-typ-przyjecia Planowy.
+Daniel-Schmidt has-lek Penicillin.
+
+Timothy-Burns is a pacjent and has-age equal-to 67 and has-grupe-krwi equal-to 'A-'.
+Timothy-Burns has-plec Kobieta.
+Timothy-Burns has-stan-zdrowia Astma.
